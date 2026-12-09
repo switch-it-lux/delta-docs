@@ -2,6 +2,13 @@
 
 ## Delta 2.6
 
+### Delta 2.6 - Patch 8/12/2026
+
+- Delta Document Storage Portal:
+  - Option to auto-open file in the document preview panel.
+- Bug fixes:
+  - [#3886] Delta Document Storage: missing or disallowed file name extension should return 400 instead of a 500.
+
 ### Delta 2.6 - Release 12/10/2026
 
 - Migration .Net8.0 to .Net10.0.
