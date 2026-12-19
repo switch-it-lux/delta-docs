@@ -1,6 +1,30 @@
 ﻿# Delta Release Notes
 
+## Delta 2.7
+
+### Delta 2.7 - Release in progress
+
+- Delta Document Storage Portal 2.7.0:
+  - Support for OpenAI API specification.
+- Support for Aspire.
+- Minor bug fixes and improvements.
+
 ## Delta 2.6
+
+### Delta 2.6 - Patch in progress
+
+- Delta Document Storage 2.6.1:
+  - Support for OCR priority.
+  - Tesseract OCR load balancing management.
+
+### Delta 2.6 - Patch 17/12/2026
+
+- Delta Document Storage Portal 2.6.1:
+  - Open a contextual pages (parts) for a document item.
+- Vulnerable package updates.
+- Bug fixes:
+  - [#3971] Delta Process VS Add-in: support for VS2026.
+  - [#3972] Delta Document Storage: classifications predicate not dropped before DocStore database migration.
 
 ### Delta 2.6 - Patch 8/12/2026
 
